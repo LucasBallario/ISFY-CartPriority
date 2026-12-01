@@ -82,6 +82,18 @@ body {
   box-shadow: 0 0 0 3px var(--glow-soft);
 }
 
+/* Hide native number spinners */
+.input-field[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.input-field[type="number"]::-webkit-outer-spin-button,
+.input-field[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
 .btn-primary {
   display: inline-flex;
   align-items: center;
